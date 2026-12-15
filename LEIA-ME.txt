@@ -1,0 +1,10 @@
+O RESGATE DO PAPAI URSO — FASE 1 V3
+
+Extraia o ZIP e abra index.html no Chrome/Edge.
+A / D ou setas = mover | Espaço = pular | E = interagir | Tab = mochila | Esc = fechar.
+
+CORREÇÕES V3: cozinha refeita em pixel art, sem o fundo simplificado; portas retangulares artificiais removidas da sala e cozinha. A passagem à cozinha e a saída à rua são opções no mesmo acesso, à direita da sala, acionadas por E. A imagem da geladeira pertence ao próprio cenário, e sua interação fica alinhada a ela.
+
+A fotografia da sala é a original fornecida pelo usuário. Bally tem sprite pixelado e visualização da imagem original.
+
+A música é arquivo fornecido pelo usuário para uso local pessoal.
